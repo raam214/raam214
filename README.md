@@ -10,7 +10,7 @@
 
 ## 🚀 About Me
 
-- 🎓 B.Tech CSE — MIT College Pune (2025)
+- 🎓 B.Tech CSE — MIT College, Chha. Sambhaji Nagar(2025)
 - 💼 Data Science Intern @ Rubixe, Bangalore
 - 🔭 Building production-grade ML & AI applications
 - 📍 Pune, Maharashtra, India
