@@ -1,6 +1,6 @@
 # Hi, I'm Ram Dukare 👋
 
-### Data Scientist · ML Engineer · AI Developer · Data Analyst
+### Data Analyst · Data Scientist · ML Engineer · AI Developer
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-raam214.github.io-00f5c4?style=for-the-badge)](https://raam214.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ram_Dukare-0ea5e9?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ram-dukare)
@@ -55,4 +55,4 @@
 
 ---
 
-⭐ **Open to Data Analyst / Data Scientist / ML Engineer roles — Pune & Remote**
+⭐ **Open to Data Analyst / Data Scientist / ML Engineer roles / AI Developer — **
